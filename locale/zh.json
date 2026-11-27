@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "UI 布局工作室",
+    "description": "用百分比和嵌套容器画出游戏 HUD / Web UI 的布局表，DSH 写界面代码前会自动读取。"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "UI Layout Studio",
+    "description": "Draw percent-based, nested UI/HUD layouts and let DSH read the layout table before writing interface code."
+  }
+}

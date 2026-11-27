@@ -1,0 +1,3 @@
+- insert:
+    - id: ui-layout-studio
+      name: '@local/ui-layout-studio'
