@@ -4,6 +4,11 @@
   "private": true,
   "type": "module",
   "description": "Visual layout studio for game HUD and web UI: draw percent-based nested regions, then let DSH read the layout table while writing UI code.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fyuuu12bit/dsh-ui-layout-studio.git"
+  },
+  "homepage": "https://github.com/fyuuu12bit/dsh-ui-layout-studio#readme",
   "exports": {
     ".": "./index.js",
     "./client": "./client.js",

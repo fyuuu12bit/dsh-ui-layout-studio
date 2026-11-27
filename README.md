@@ -11,7 +11,7 @@ Requires a DeepSeek Harness build with the Web GUI and the `web` profile (`dsh w
 1. Get the folder onto your machine:
 
    ```bash
-   git clone https://github.com/<your-name>/ui-layout-studio.git
+   git clone https://github.com/fyuuu12bit/dsh-ui-layout-studio.git
    ```
 
    or download the repository ZIP from GitHub and unzip it. Put it somewhere permanent, e.g.
